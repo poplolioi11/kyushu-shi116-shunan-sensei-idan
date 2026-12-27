@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "周南先生醫談(九州大學醫學圖書館 シ-116) / Shūnan sensei idan [Medical Conversations of Master Shūnan]: Transcription Dataset",
+  "version": "0.2.1",
+  "message": "Please cite this dataset version and source copy.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "repository-code": "https://github.com/poplolioi11/kyushu-shi116-shunan-sensei-idan",
+  "keywords": [
+    "周南先生醫談",
+    "山縣周南",
+    "九州大學",
+    "和漢古醫書",
+    "漢文醫談",
+    "照護史",
+    "脈診",
+    "Shūnan sensei idan",
+    "Kyushu University",
+    "History of Medicine",
+    "Literary Chinese",
+    "Early modern Japan",
+    "Medical manuscripts",
+    "TEI",
+    "臨床醫學",
+    "Clinical medicine",
+    "診斷",
+    "Diagnosis",
+    "病患照護",
+    "Patient care",
+    "醫學史",
+    "History of Japanese medicine",
+    "日本醫學史",
+    "Medicine",
+    "醫學",
+    "History of diagnosis",
+    "診斷史",
+    "醫學寫本",
+    "Pulse diagnosis"
+  ],
+  "url": "https://github.com/poplolioi11/kyushu-shi116-shunan-sensei-idan/releases/tag/v0.2.1"
+}

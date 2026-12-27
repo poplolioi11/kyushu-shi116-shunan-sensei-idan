@@ -1,0 +1,97 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24440188",
+  "base_archive_sha256": "ec36ec967173b0991ac993874cfb1398bb60c64c678c1881fe711bd5dd9cbf64",
+  "concept_doi": "10.5281/zenodo.24440024",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Non-blind AI review of the listed glyphs only. No human or expert verification.",
+  "position_convention": "Zero-based, end-exclusive Unicode codepoint ranges in each complete JSON text unit, including marks. Boxes give approximate column positions in the identified image, left/top inclusive, right/bottom exclusive.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 8,
+      "unit": "008-R-C06",
+      "start": 17,
+      "end": 18,
+      "before": "兀",
+      "after": "兇",
+      "candidate": "兇",
+      "decision": "採用",
+      "reason": "「工」下字上部為凵形，凵內見交叉筆，下部另起儿形。下接的重文號照錄。",
+      "source_image_sha256": "ab89a73dea7b56a818de3f2571f82905458f0ace0cef1f68a46ac950ba4f610d",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100347929/v4/KYUS/KYUS-00939/KYUS-00939-00007.tif/full/full/0/default.jpg",
+      "image_size": [
+        4500,
+        3003
+      ],
+      "bbox_xyxy": [
+        2783,
+        694,
+        2929,
+        2540
+      ],
+      "bbox_scope": "approximate column"
+    },
+    {
+      "id": "C002",
+      "frame": 8,
+      "unit": "008-R-C06",
+      "start": 20,
+      "end": 21,
+      "before": "爲",
+      "after": "為",
+      "candidate": "為",
+      "decision": "採用",
+      "reason": "「以」下字左上有獨立點，右側橫筆穿過長撇，下接連折，依所見字頭錄作「為」。",
+      "source_image_sha256": "ab89a73dea7b56a818de3f2571f82905458f0ace0cef1f68a46ac950ba4f610d",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100347929/v4/KYUS/KYUS-00939/KYUS-00939-00007.tif/full/full/0/default.jpg",
+      "image_size": [
+        4500,
+        3003
+      ],
+      "bbox_xyxy": [
+        2783,
+        694,
+        2929,
+        2540
+      ],
+      "bbox_scope": "approximate column"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "Q001",
+      "frame": 8,
+      "unit": "008-L-C06",
+      "start": 10,
+      "end": 11,
+      "before": "悟",
+      "after": "悟",
+      "candidate": "恬",
+      "decision": "維持前讀，待核",
+      "reason": "「得」下字右旁上有斜筆，下見口形，中間右側的直痕緊接蟲孔，難分筆畫與紙損。「恬」可作候選，暫留前讀。",
+      "source_image_sha256": "ab89a73dea7b56a818de3f2571f82905458f0ace0cef1f68a46ac950ba4f610d",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100347929/v4/KYUS/KYUS-00939/KYUS-00939-00007.tif/full/full/0/default.jpg",
+      "image_size": [
+        4500,
+        3003
+      ],
+      "bbox_xyxy": [
+        1233,
+        694,
+        1379,
+        2540
+      ],
+      "bbox_scope": "approximate column"
+    }
+  ],
+  "metadata_corrections": [
+    {
+      "field": "counts.units",
+      "before": 202,
+      "after": 201,
+      "reason": "前版主檔、逐欄文字和 TEI 各有 201 個單元，將 counts.units 從 202 更正為 201，未增刪單元。"
+    }
+  ]
+}
